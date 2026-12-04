@@ -3,9 +3,9 @@
     "id": "pico",
     "name": "Pico Display",
     "category": "Embedded display modules",
-    "tagline": "A compact starting point for your embedded interface.",
-    "summary": "Integrate a display module into your own enclosure and build the interface with Brilliant Display Environment.",
-    "audience": "Embedded developers and equipment designers integrating a display into their own product.",
+    "tagline": "Compact display modules for OEM equipment.",
+    "summary": "Integrate a compact display module into your own equipment enclosure and develop the user interface with Brilliant Development Environment (BDE).",
+    "audience": "OEM equipment designers and embedded developers selecting a display module for their own electronics and enclosure.",
     "highlights": [
       "Compact display formats for custom equipment",
       "Visual screen design with BDE",
@@ -18,7 +18,7 @@
       ],
       [
         "Development software",
-        "Brilliant Display Environment"
+        "Brilliant Development Environment"
       ],
       [
         "Integration",
@@ -168,9 +168,9 @@
     "id": "infinite",
     "name": "Infinite Display",
     "category": "STM32H750 display platform",
-    "tagline": "A display platform for larger embedded interfaces.",
-    "summary": "An STM32H750-based display family with screen sizes from 4.6 to 10.1 inches.",
-    "audience": "Equipment developers selecting a display for an embedded operator interface.",
+    "tagline": "Larger embedded interfaces for equipment builders.",
+    "summary": "An STM32H750-based display family with screen sizes from 4.6 to 10.1 inches for embedded operator interfaces.",
+    "audience": "OEM equipment developers selecting a display platform for operator panels, status displays and application integration.",
     "highlights": [
       "STM32H750 microcontroller",
       "4.6-, 5-, 7-, 8- and 10.1-inch screen formats",
@@ -342,9 +342,9 @@
     "id": "aeternus",
     "name": "Aeternus Display",
     "category": "Enclosed HMI",
-    "tagline": "Connect your interface to the world around it.",
+    "tagline": "Enclosed touch interfaces for connected equipment.",
     "summary": "An enclosed HMI family combining a touch display with peripheral connections and Python-based application development.",
-    "audience": "Equipment builders looking for an enclosed interface with direct peripheral connectivity.",
+    "audience": "Equipment builders seeking an enclosed operator interface with peripheral connectivity; confirm interfaces for the selected model.",
     "highlights": [
       "IPS display with capacitive touch",
       "GPIO, PWM, analog input and I²C connectivity",
@@ -419,9 +419,9 @@
     "id": "omni",
     "name": "Omni HMI / PLC",
     "category": "Display and control",
-    "tagline": "Bring equipment monitoring and control together.",
+    "tagline": "Equipment monitoring and control in one platform.",
     "summary": "Choose an HMI with integrated PLC functionality or a compact PLC with a display, with industrial inputs and outputs for equipment control.",
-    "audience": "Automation and equipment projects requiring relay outputs, isolated inputs and an operator display.",
+    "audience": "Automation engineers and OEM equipment builders requiring relay outputs, isolated inputs and an operator display.",
     "highlights": [
       "Omni HMI and Omni PLC configurations",
       "Relay outputs and isolated 24V DC inputs",

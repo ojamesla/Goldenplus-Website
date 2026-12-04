@@ -54,7 +54,7 @@ Check `/`, `/products.html`, and `/product.html?id=pico`, `?id=infinite`, `?id=a
 - STM32-Infinite follows Pico in the catalog. The detail page lists 4.6, 5, 7, 8 and 10.1-inch formats. Front photos are available for 5, 7, 8 and 10.1 inches.
 - The Infinite onboard I/O table lists GPIO, ADC, PWM, Wi-Fi, UART, CAN, RS-485 and Ethernet by screen size. Ethernet availability for 4.6 and 5 inches awaits confirmation.
 - Infinite temporarily uses the same English and Traditional Chinese product range brochures as Pico. Aeternus now lists GPIO among its peripheral interfaces.
-- Website copy uses the full name Brilliant Display Environment (BDE).
+- Website copy uses the full name Brilliant Development Environment (BDE).
 
 ## Publishing updates and avoiding stale caches
 
@@ -89,3 +89,9 @@ The News directory rewrite uses `[L]`, which is supported by older Apache hosts,
 ## Optional product photos
 
 Pico's detail page includes the original lineup image and four individual product photos. The optional `gallery` array in `data/products.json` contains `src`, `alt`, `caption`, intrinsic `width`/`height`, and an optional `featured` flag for a full-width image. Supported sources are local images directly under `assets/images/` with lowercase letters, digits or hyphens and a webp/png/jpg/jpeg extension. Photos link to their original files in a new tab. Families without a gallery retain their existing text/table layout.
+
+## Production SEO
+
+Upload `robots.txt` and `sitemap.xml` at the production document root with the updated HTML. The sitemap and main-page canonical tags use `https://goldenplus-elec.com.tw`. When adding or removing a product family or a news article with local content, update the corresponding clean URL in `sitemap.xml`. After deployment, verify the sitemap and its URLs on the production host before submitting it to Google Search Console.
+
+Dynamic product and article templates do not use a shared static canonical. Review detail-page SEO and live URLs separately. Preserve NewsManager-owned content. robots.txt and sitemap.xml require explicit release policy review.
