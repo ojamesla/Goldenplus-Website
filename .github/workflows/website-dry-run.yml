@@ -1,0 +1,39 @@
+name: Website offline deployment plan
+on:
+  workflow_dispatch:
+    inputs:
+      base:
+        description: Full base commit SHA
+        required: true
+        type: string
+      target:
+        description: Full target commit SHA
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Generate offline plan
+        env:
+          BASE_SHA: ${{ inputs.base }}
+          TARGET_SHA: ${{ inputs.target }}
+        run: |
+          set -eu
+          mkdir -p plan-artifact
+          python3 -B tools/deployment/planner.py --repo . --base "$BASE_SHA" --target "$TARGET_SHA" --output plan-artifact/plan.json
+          python3 -B tools/deployment/validate_plan.py plan-artifact/plan.json
+          (cd plan-artifact && sha256sum plan.json > SHA256SUMS.txt && sha256sum -c SHA256SUMS.txt)
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: website-offline-plan
+          path: plan-artifact/
+          if-no-files-found: error
+          retention-days: 7
